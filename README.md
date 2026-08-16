@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Jayyad Jamal 👋
 
-<!--
-**jayyadjamal/jayyadjamal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mechanical Engineering Student | CAD & Product Design | Automotive Engineering
 
-Here are some ideas to get you started:
+I'm a Mechanical Engineering student at the **University of Engineering and Technology (UET) Peshawar**, passionate about mechanical design, CAD, product development, manufacturing, and automotive engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning engineering concepts into practical designs using CAD and engineering tools.
+
+---
+
+## 🛠️ Skills & Tools
+
+- **CAD & Design:** SolidWorks, AutoCAD
+- **Mechanical Engineering:** Engineering Drawing, Mechanical Design, Manufacturing
+- **Electronics & Prototyping:** Arduino, Sensors
+- **Programming:** Basic Python
+- **Other:** Git & GitHub
+
+---
+
+## 🚀 Projects
+
+### 🔹 SolidWorks Mechanical Designs
+3D mechanical parts, assemblies, and engineering designs developed using SolidWorks.
+
+### 🔹 AutoCAD Engineering Drawings
+2D technical drawings and mechanical design projects created using AutoCAD.
+
+### 🔹 Arduino Radar System
+An Arduino-based radar system using an ultrasonic sensor and servo motor for object detection and visualization.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced SolidWorks
+- Advanced AutoCAD
+- Mechanical Product Design
+- Automotive Engineering
+- Manufacturing & Production
+- Git & GitHub
+
+---
+
+## 🎯 Career Interests
+
+- Mechanical Design
+- CAD / Product Development
+- Automotive Engineering
+- Manufacturing
+- Research & Development
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: [Jayyad Jamal](www.linkedin.com/in/jayyad-jamal)
+- 📧 Email: jayyadjamal777@gmail.com
+
+---
+
+⭐ *Always learning, designing, and building.*
