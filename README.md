@@ -54,7 +54,7 @@ An Arduino-based radar system using an ultrasonic sensor and servo motor for obj
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Jayyad Jamal](www.linkedin.com/in/jayyad-jamal)
+- 💼 LinkedIn: [www.linkedin.com/in/jayyad-jamal]
 - 📧 Email: jayyadjamal777@gmail.com
 
 ---
